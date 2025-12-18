@@ -1,7 +1,7 @@
 #!/bin/bash
 echo "===== Deployment Started ====="
 
-cd /home/ibyte/devops-setup/wordpress-docker || exit
+cd /home/ibyte/login-page-practice || exit
 
 git pull origin main
 
